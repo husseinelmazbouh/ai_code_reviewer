@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("../images/code-review-background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Upload Section */
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    resize: vertical;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fafafa;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+/* File and Button Row */
+.file-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input[type="file"] {
+    flex: 1;
+    min-width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px;
+    background-color: #fafafa;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Result Card */
+.result-box {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f9fafb;
+    padding: 15px;
+}
+
+.result-box h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #111;
+}
+
+.result-box ul {
+    list-style: none;
+    line-height: 1.6;
+    color: #333;
+}
+
+.result-box ul li strong {
+    color: #000;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .file-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 30%;
+    }
+}
